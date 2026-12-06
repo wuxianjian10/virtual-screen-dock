@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<vdd_settings>
+    <monitors>
+        <count>1</count>
+    </monitors>
+    <gpu>
+        <friendlyname>default</friendlyname>
+    </gpu>
+	<global>
+		<!--全局刷新率，会套用到每个分辨率-->
+		<g_refresh_rate>60</g_refresh_rate>
+	</global>
+    <resolutions>
+        <!--只保留 1920x1080，避免出现更高分辨率-->
+        <resolution>
+            <width>1920</width>
+            <height>1080</height>
+            <refresh_rate>60</refresh_rate>
+        </resolution>
+    </resolutions>
+    <options>
+		<CustomEdid>false</CustomEdid>
+		<PreventSpoof>false</PreventSpoof>
+		<EdidCeaOverride>false</EdidCeaOverride>
+		<HardwareCursor>true</HardwareCursor>
+		<SDR10bit>false</SDR10bit>
+		<HDRPlus>false</HDRPlus>
+		<logging>false</logging>
+        <debuglogging>false</debuglogging>
+	</options>
+</vdd_settings>
